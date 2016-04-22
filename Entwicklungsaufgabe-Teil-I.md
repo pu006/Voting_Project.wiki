@@ -1,6 +1,4 @@
-Welcome to the Voting_Project wiki!
-
-Hier is our Projekt! 
+# Hier is our Projekt! 
 DE <https://e-learning.hdm-stuttgart.de/moodle/course/view.php?id=53>
 
 Erstellen Sie eine Anwendung für Votings in Vorlesungen mit den folgenden Eigenschaften:
