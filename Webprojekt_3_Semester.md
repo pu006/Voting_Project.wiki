@@ -2,8 +2,8 @@ Welcome to the Voting_Project wiki!
 
 Hier is our Projekt! 
 DE <https://e-learning.hdm-stuttgart.de/moodle/course/view.php?id=53>
-Erstellen Sie eine Anwendung für Votings in Vorlesungen mit
-den folgenden Eigenschaften:
+
+Erstellen Sie eine Anwendung für Votings in Vorlesungen mit den folgenden Eigenschaften:
 * Es können durch einen Administrator Dozenten angelegt werden.
 * Dozenten können sich zur Verwaltung über Login anmelden können.
 * Es können Vorlesungen angelegt und gelöscht werden. Jeder Dozent hat nur Zugriff auf seine Vorlesungen
